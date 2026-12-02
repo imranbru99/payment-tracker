@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#fff7ed"/>
+  <rect x="760" y="80" width="440" height="560" rx="28" fill="#B45309"/>
+  <text x="800" y="180" fill="#fff" font-family="Segoe UI, Arial" font-size="34" font-weight="700">Paidlog</text>
+  <text x="800" y="250" fill="#fff" font-family="Segoe UI, Arial" font-size="22">Payment Tracker</text>
+  <text x="70" y="100" fill="#9a3412" font-family="Segoe UI, Arial" font-size="28" font-weight="700">Payments</text>
+  <circle cx="120" cy="240" r="14" fill="#B45309"/><text x="170" y="248" fill="#0f172a" font-family="Segoe UI, Arial" font-size="24">Payer 1 · 18.50 · cash</text><circle cx="120" cy="330" r="14" fill="#B45309"/><text x="170" y="338" fill="#0f172a" font-family="Segoe UI, Arial" font-size="24">Payer 2 · 36.50 · card</text><circle cx="120" cy="420" r="14" fill="#B45309"/><text x="170" y="428" fill="#0f172a" font-family="Segoe UI, Arial" font-size="24">Payer 3 · 54.50 · transfer</text><circle cx="120" cy="510" r="14" fill="#B45309"/><text x="170" y="518" fill="#0f172a" font-family="Segoe UI, Arial" font-size="24">Payer 4 · 72.50 · cash</text>
+</svg>
